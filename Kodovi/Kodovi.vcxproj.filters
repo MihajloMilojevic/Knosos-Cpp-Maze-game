@@ -1,0 +1,189 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\MazeLib">
+      <UniqueIdentifier>{21072671-d2c8-4d2f-bea7-f7c23894299d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\MazeLib">
+      <UniqueIdentifier>{2281de03-44c8-466c-848c-fbc59ef2fa6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\MazeLib\Generators">
+      <UniqueIdentifier>{0ddc562a-79d9-484e-afd3-e80562b58d93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\MazeLib\Generators">
+      <UniqueIdentifier>{96d5643b-285b-41f9-9566-fd911e538b6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameLib">
+      <UniqueIdentifier>{55f6153c-3bea-4b4a-ba08-478cdb4faace}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameLib">
+      <UniqueIdentifier>{1d53aec1-c711-48c9-a635-485a4f256327}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\MazeLib\Printers">
+      <UniqueIdentifier>{7b8f003d-a3fb-4321-af6a-49a3dc5892f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\MazeLib\Printers">
+      <UniqueIdentifier>{ee634957-fa55-4a77-95eb-38995a9cd123}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MazeErrors.cpp">
+      <Filter>Source Files\MazeLib</Filter>
+    </ClCompile>
+    <ClCompile Include="Maze.cpp">
+      <Filter>Source Files\MazeLib</Filter>
+    </ClCompile>
+    <ClCompile Include="MazeFactory.cpp">
+      <Filter>Source Files\MazeLib</Filter>
+    </ClCompile>
+    <ClCompile Include="MazeInfo.cpp">
+      <Filter>Source Files\MazeLib</Filter>
+    </ClCompile>
+    <ClCompile Include="MazeSolver.cpp">
+      <Filter>Source Files\MazeLib</Filter>
+    </ClCompile>
+    <ClCompile Include="DFSMazeGenerator.cpp">
+      <Filter>Source Files\MazeLib\Generators</Filter>
+    </ClCompile>
+    <ClCompile Include="MazeGenerator.cpp">
+      <Filter>Source Files\MazeLib\Generators</Filter>
+    </ClCompile>
+    <ClCompile Include="MazeGeneratorFactory.cpp">
+      <Filter>Source Files\MazeLib\Generators</Filter>
+    </ClCompile>
+    <ClCompile Include="PrimsMazeGenerator.cpp">
+      <Filter>Source Files\MazeLib\Generators</Filter>
+    </ClCompile>
+    <ClCompile Include="BaseMazePrinter.cpp">
+      <Filter>Source Files\MazeLib\Printers</Filter>
+    </ClCompile>
+    <ClCompile Include="MonochromaticMazePrinter.cpp">
+      <Filter>Source Files\MazeLib\Printers</Filter>
+    </ClCompile>
+    <ClCompile Include="ColoredMazePrinter.cpp">
+      <Filter>Source Files\MazeLib\Printers</Filter>
+    </ClCompile>
+    <ClCompile Include="FogOfWarColoredMazePrinter.cpp">
+      <Filter>Source Files\MazeLib\Printers</Filter>
+    </ClCompile>
+    <ClCompile Include="Inventory.cpp">
+      <Filter>Source Files\GameLib</Filter>
+    </ClCompile>
+    <ClCompile Include="Effects.cpp">
+      <Filter>Source Files\GameLib</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>Source Files\GameLib</Filter>
+    </ClCompile>
+    <ClCompile Include="Item.cpp">
+      <Filter>Source Files\GameLib</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy.cpp">
+      <Filter>Source Files\GameLib</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>Source Files\GameLib</Filter>
+    </ClCompile>
+    <ClCompile Include="Args.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="testing.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="KruskalMazeGenerator.cpp">
+      <Filter>Source Files\MazeLib\Generators</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Maze.h">
+      <Filter>Header Files\MazeLib</Filter>
+    </ClInclude>
+    <ClInclude Include="MazeFactory.h">
+      <Filter>Header Files\MazeLib</Filter>
+    </ClInclude>
+    <ClInclude Include="mazelib.h">
+      <Filter>Header Files\MazeLib</Filter>
+    </ClInclude>
+    <ClInclude Include="MazeInfo.h">
+      <Filter>Header Files\MazeLib</Filter>
+    </ClInclude>
+    <ClInclude Include="MazeSolver.h">
+      <Filter>Header Files\MazeLib</Filter>
+    </ClInclude>
+    <ClInclude Include="DFSMazeGenerator.h">
+      <Filter>Header Files\MazeLib\Generators</Filter>
+    </ClInclude>
+    <ClInclude Include="MazeGenerator.h">
+      <Filter>Header Files\MazeLib\Generators</Filter>
+    </ClInclude>
+    <ClInclude Include="MazeGeneratorFactory.h">
+      <Filter>Header Files\MazeLib\Generators</Filter>
+    </ClInclude>
+    <ClInclude Include="PrimsMazeGenerator.h">
+      <Filter>Header Files\MazeLib\Generators</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseMazePrinter.h">
+      <Filter>Header Files\MazeLib\Printers</Filter>
+    </ClInclude>
+    <ClInclude Include="MonochromaticMazePrinter.h">
+      <Filter>Header Files\MazeLib\Printers</Filter>
+    </ClInclude>
+    <ClInclude Include="ColoredMazePrinter.h">
+      <Filter>Header Files\MazeLib\Printers</Filter>
+    </ClInclude>
+    <ClInclude Include="FogOfWarColoredMazePrinter.h">
+      <Filter>Header Files\MazeLib\Printers</Filter>
+    </ClInclude>
+    <ClInclude Include="Printers.h">
+      <Filter>Header Files\MazeLib\Printers</Filter>
+    </ClInclude>
+    <ClInclude Include="MazeErrors.h">
+      <Filter>Header Files\MazeLib</Filter>
+    </ClInclude>
+    <ClInclude Include="Inventory.h">
+      <Filter>Header Files\GameLib</Filter>
+    </ClInclude>
+    <ClInclude Include="Effects.h">
+      <Filter>Header Files\GameLib</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>Header Files\GameLib</Filter>
+    </ClInclude>
+    <ClInclude Include="Item.h">
+      <Filter>Header Files\GameLib</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.h">
+      <Filter>Header Files\GameLib</Filter>
+    </ClInclude>
+    <ClInclude Include="gamelib.h">
+      <Filter>Header Files\GameLib</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>Header Files\GameLib</Filter>
+    </ClInclude>
+    <ClInclude Include="Args.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="testing.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="KruskalMazeGenerator.h">
+      <Filter>Header Files\MazeLib\Generators</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
